@@ -1,0 +1,427 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f8fc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #101c35;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #0ea5e9;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Home Section */
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(135deg, #101c35, #075985);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #38bdf8;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #0ea5e9;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #0284c7;
+}
+
+/* About Section */
+.about {
+    padding: 70px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+    font-size: 32px;
+    color: #101c35;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* Services Section */
+.services {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #f1f5f9;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.service-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.service-card h3 {
+    color: #075985;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    font-size: 16px;
+}
+
+/* Contact Section */
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.contact form {
+    max-width: 550px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #0ea5e9;
+}
+
+.contact textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact form .btn {
+    align-self: center;
+}
+
+#formMessage {
+    margin-top: 15px;
+    color: #075985;
+}
+
+/* Footer */
+footer {
+    background-color: #101c35;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background-color: #101c35;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 18px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .services,
+    .contact {
+        padding: 50px 6%;
+    }
+}
+/* PORTFOLIO SECTION */
+
+.portfolio {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+/* Continue with the complete Portfolio CSS code */
+
+/* HOW WE WORK SECTION */
+
+.how-we-work {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #f1f5f9;
+}
+
+.how-we-work h2 {
+    color: #101c35;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.process-intro {
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+.process-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.process-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.process-card h3 {
+    color: #0ea5e9;
+    font-size: 30px;
+}
+
+.process-card h4 {
+    color: #101c35;
+    margin: 12px 0;
+}
+
+.process-card p {
+    color: #475569;
+}
+
+@media (max-width: 768px) {
+    .process-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* WHY CHOOSE US SECTION */
+
+.why-choose {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.why-choose h2 {
+    color: #101c35;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.why-intro {
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.why-card {
+    background-color: #f1f5f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-6px);
+}
+
+.why-card h3 {
+    color: #075985;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #475569;
+}
+
+@media (max-width: 768px) {
+    .why-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* WHATSAPP CONTACT BUTTON */
+
+.whatsapp-contact {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.whatsapp-contact h3 {
+    color: #101c35;
+    margin-bottom: 10px;
+}
+
+.whatsapp-contact p {
+    margin-bottom: 18px;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background-color: #128C7E;
+}
